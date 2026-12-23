@@ -115,7 +115,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$STOCKSIFT is the STOCKSIFT token on Robinhood Chain. Contract address: announced on https://stocksift.xyz at launch. It has no promised value, and nothing on the site needs it. Token features (Concept, not built): distributions with more than 500 recipients, and claim pages with the giver's own look.
+$STOCKSIFT is the STOCKSIFT token on Robinhood Chain. Contract address: `0x131e8333318fe043285014fbdaa46379f172f0e5`, the only one, also shown on https://stocksift.xyz/token. It has no promised value, and nothing on the site needs it. Token features (Concept, not built): distributions with more than 500 recipients, and claim pages with the giver's own look.
 
 ## Deploy your own
 

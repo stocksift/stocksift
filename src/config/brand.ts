@@ -3,7 +3,7 @@
 // explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of $STOCKSIFT on Robinhood Chain. "TBA" until the token exists. */
-const CA: string = "TBA";
+const CA: string = "0x131e8333318fe043285014fbdaa46379f172f0e5";
 
 /** True once the domain serves this site. While false, pages carry noindex. */
 export const DOMAIN_LIVE: boolean = true;
